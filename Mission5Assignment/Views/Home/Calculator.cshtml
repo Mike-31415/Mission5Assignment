@@ -1,0 +1,33 @@
+﻿@{
+    ViewData["Title"] = "Calculator";
+}
+<section class="content-section">
+    <h1>@ViewData["Title"]</h1>
+    <div class="page-container">
+        <div>
+            <label>Hours Needed:</label>
+            <input type="number" id="hours" min="1" />
+            <span id="hoursError" style="color:red;"></span>
+        </div>
+    
+        <div>
+            <label>Rate Per Hour:</label>
+            <input type="text" id="rate" value="25" readonly />
+        </div>
+    
+        <div>
+            <button id="calculateBtn">Calculate Total</button>
+        </div>
+    
+        <div>
+            <label>Total Cost:</label>
+            <input type="text" id="total" readonly />
+        </div>
+    
+        <br />
+    
+        @section Scripts {
+            <script src="~/js/calculator.js"></script>
+        }
+    </div>
+</section>
